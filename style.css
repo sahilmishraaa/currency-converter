@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffe6e6;
+    font-family: Arial, sans-serif;
+}
+
+.converter {
+    width: 300px;
+}
+
+.display-box {
+    background: #f5f5f5;
+    border: 2px solid #555;
+    box-shadow: 2px 2px 0 #000;
+    padding: 10px;
+    margin-bottom: 6px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.display-box select {
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.display-box span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #222;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.keypad button {
+    height: 65px;
+    border: 2px solid #444;
+    background: #f7f7f7;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 2px 2px 0 #000;
+}
+
+.button-number:hover {
+    background: #c6c6c6;
+}
+
+.keypad button:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+}
+
+#delete-btn {
+    background: #c94c4c;
+    color: white;
+}
+#delete-btn:hover {
+    background: #c71616;
+}
+
+#dot-btn {
+    color: white;
+    background: #69a5c7;
+}
+#dot-btn:hover {
+    background: #098fdd;
+}
+
+#convert-btn {
+    grid-column: span 3;
+    color: white;
+    background: #208a58;
+}
+#convert-btn:hover {
+    background: #00af5d;
+}
+
+.display-box {
+    overflow: hidden;
+}
+#result-display {
+    word-break: break-all;
+}

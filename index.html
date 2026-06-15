@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="converter">
+
+        <div class="display-box">
+            <select id="from-currency">
+                <option>USD</option>
+            </select>
+
+            <span id="amount-display">0.000</span>
+        </div>
+
+        <div class="display-box">
+            <select id="to-currency">
+                <option>INR</option>
+            </select>
+
+            <span id="result-display">0.000</span>
+        </div>
+
+        <div class="keypad">
+            <button class="button-number">1</button>
+            <button class="button-number">2</button>
+            <button class="button-number">3</button>
+
+            <button class="button-number">4</button>
+            <button class="button-number">5</button>
+            <button class="button-number">6</button>
+
+            <button class="button-number">7</button>
+            <button class="button-number">8</button>
+            <button class="button-number">9</button>
+
+            <button id="dot-btn" class="button-number">.</button>
+            <button class="button-number">0</button>
+            <button id="delete-btn">⌫</button>
+
+            <button id="convert-btn">Convert</button>
+        </div>
+
+    </div>
+
+    <script type = "module" src="script.js"></script>
+</body>
+</html>
